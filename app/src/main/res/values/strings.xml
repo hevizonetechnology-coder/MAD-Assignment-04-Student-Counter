@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Counter</string>
+    <string name="title_students">Saved Students</string>
+
+    <string name="hint_name">Student Name</string>
+    <string name="hint_section">Section</string>
+    <string name="btn_save">Save Student</string>
+    <string name="btn_view">View Students</string>
+
+    <string name="err_name">Please enter the student name</string>
+    <string name="err_section">Please enter the section</string>
+    <string name="msg_saved">Saved as %1$s</string>
+    <string name="msg_save_failed">Could not save the student. Check your internet and try again.</string>
+
+    <string name="msg_loading">Loading students...</string>
+    <string name="msg_empty">No students saved yet.</string>
+    <string name="msg_load_failed">Could not load the records. Check your internet and try again.</string>
+</resources>
