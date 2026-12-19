@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Student Counter</string>
-    <string name="title_students">Saved Students</string>
+    <string name="title_signup">Student Signup</string>
+    <string name="title_students">All Students</string>
 
-    <string name="hint_name">Student Name</string>
-    <string name="hint_section">Section</string>
+    <string name="hint_name">Enter Student Name</string>
+    <string name="hint_section">Enter Section</string>
     <string name="btn_save">Save Student</string>
     <string name="btn_view">View Students</string>
 
-    <string name="err_name">Please enter the student name</string>
-    <string name="err_section">Please enter the section</string>
+    <string name="err_fields">Please fill all fields</string>
     <string name="msg_saved">Saved as %1$s</string>
     <string name="msg_save_failed">Could not save the student. Check your internet and try again.</string>
 

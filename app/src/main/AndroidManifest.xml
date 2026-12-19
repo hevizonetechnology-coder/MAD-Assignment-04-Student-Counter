@@ -20,9 +20,7 @@
 
         <activity
             android:name=".StudentListActivity"
-            android:exported="false"
-            android:label="@string/title_students"
-            android:parentActivityName=".MainActivity" />
+            android:exported="false" />
 
     </application>
 

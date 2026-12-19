@@ -44,14 +44,8 @@ public class MainActivity extends AppCompatActivity {
         final String name = etName.getText().toString().trim();
         final String section = etSection.getText().toString().trim();
 
-        if (name.isEmpty()) {
-            etName.setError(getString(R.string.err_name));
-            etName.requestFocus();
-            return;
-        }
-        if (section.isEmpty()) {
-            etSection.setError(getString(R.string.err_section));
-            etSection.requestFocus();
+        if (name.isEmpty() || section.isEmpty()) {
+            Toast.makeText(this, R.string.err_fields, Toast.LENGTH_SHORT).show();
             return;
         }
 

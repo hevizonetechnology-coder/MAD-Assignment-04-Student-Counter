@@ -1,6 +1,7 @@
 package com.mudassar.studentcounter;
 
 import android.os.Bundle;
+import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.ListView;
 import android.widget.TextView;
@@ -23,10 +24,6 @@ public class StudentListActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_student_list);
 
-        if (getSupportActionBar() != null) {
-            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
-        }
-
         tvStatus = findViewById(R.id.tvStatus);
         lvStudents = findViewById(R.id.lvStudents);
 
@@ -46,22 +43,16 @@ public class StudentListActivity extends AppCompatActivity {
 
                     List<String> rows = new ArrayList<>();
                     for (QueryDocumentSnapshot doc : snapshot) {
-                        String line = doc.getId()
-                                + "\nName: " + doc.getString("name")
+                        String line = "Student ID: " + doc.getId()
+                                + "\nStudent Name: " + doc.getString("name")
                                 + "\nSection: " + doc.getString("section");
                         rows.add(line);
                     }
 
-                    tvStatus.setText(rows.size() + " student(s) found");
+                    tvStatus.setVisibility(View.GONE);
                     lvStudents.setAdapter(new ArrayAdapter<>(this,
-                            android.R.layout.simple_list_item_1, rows));
+                            R.layout.item_student, R.id.tvItem, rows));
                 })
                 .addOnFailureListener(e -> tvStatus.setText(R.string.msg_load_failed));
-    }
-
-    @Override
-    public boolean onSupportNavigateUp() {
-        finish();
-        return true;
     }
 }
