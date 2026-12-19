@@ -1,0 +1,15 @@
+google-services.json
+**/google-services.json
+local.properties
+.idea/
+*.iml
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+*.jks
+*.keystore
+keystore.properties
+.env
